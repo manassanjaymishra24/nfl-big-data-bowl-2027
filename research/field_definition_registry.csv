@@ -1,0 +1,23 @@
+
+dataset,field,provisional_meaning,provisional_unit,source_basis,verification_status
+combine_results.csv,combine_height,Player height,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,combine_weight,Player weight,pounds,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,hand_size,Hand measurement,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,arm_length,Arm measurement,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,wing_span,Wingspan,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,ten_yd_split,10-yard split time,seconds,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,forty,40-yard dash time,seconds,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,vertical,Vertical jump,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,broad_jump,Broad jump,inches,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,three_cone,Three-cone drill time,seconds,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,short_shuttle,Short shuttle time,seconds,Observed values and conventional Combine measurement,Unverified for 2027 schema
+combine_results.csv,bench_reps,Bench press repetitions,count,Observed values and conventional Combine measurement,Provisional interpretation
+combine_results.csv,ngs_athleticism_score,Composite athleticism rating,score,Historical NFL NGS model description,General meaning supported; exact 2027 formula unverified
+combine_results.csv,ngs_college_production_score,Composite college-production rating,score,Historical NFL NGS model description,General meaning supported; exact 2027 formula unverified
+combine_results.csv,ngs_final_score,Composite overall draft-profile rating,score,Historical NFL NGS model description,General meaning supported; exact 2027 formula unverified
+combine_tracking.csv,x,Long-axis position,unknown,Community tracking guide,Unverified against official 2027 dictionary
+combine_tracking.csv,y,Short-axis position,unknown,Community tracking guide,Unverified against official 2027 dictionary
+combine_tracking.csv,s,Speed,unknown,Community tracking guide,Unverified against official 2027 dictionary
+combine_tracking.csv,a,Acceleration,unknown,Community tracking guide,Unverified against official 2027 dictionary
+combine_tracking.csv,dis,Distance since prior frame,unknown,Community tracking guide,Unverified against official 2027 dictionary
+combine_tracking.csv,dir,Movement direction angle,unknown,Community tracking guide,Unverified against official 2027 dictionary

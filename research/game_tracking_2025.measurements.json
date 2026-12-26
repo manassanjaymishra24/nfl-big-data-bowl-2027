@@ -1,0 +1,61 @@
+{
+  "file": "game_tracking_2025.csv",
+  "total_rows": 11160903,
+  "missing_numeric_values": {
+    "x": 0,
+    "y": 0,
+    "s": 0,
+    "a": 0,
+    "dis": 0,
+    "o": 0,
+    "dir": 0
+  },
+  "non_numeric_values": {
+    "x": 0,
+    "y": 0,
+    "s": 0,
+    "a": 0,
+    "dis": 0,
+    "o": 0,
+    "dir": 0
+  },
+  "numeric_min_max": {
+    "x": {
+      "min": -5.86,
+      "max": 127.4
+    },
+    "y": {
+      "min": -8.78,
+      "max": 63.05
+    },
+    "s": {
+      "min": 0.0,
+      "max": 16.88
+    },
+    "a": {
+      "min": -14.396,
+      "max": 33.759
+    },
+    "dis": {
+      "min": 0.0,
+      "max": 4.2
+    },
+    "o": {
+      "min": 0.0,
+      "max": 360.0
+    },
+    "dir": {
+      "min": 0.0,
+      "max": 360.0
+    }
+  },
+  "x_outside_0_to_120": 2121,
+  "y_outside_0_to_53_3": 37533,
+  "negative_speed": 0,
+  "negative_distance": 0,
+  "negative_acceleration": 82,
+  "angles_outside_0_to_360": {
+    "o": 0,
+    "dir": 0
+  }
+}

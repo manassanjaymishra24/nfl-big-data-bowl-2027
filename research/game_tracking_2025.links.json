@@ -1,0 +1,12 @@
+{
+  "file": "game_tracking_2025.csv",
+  "total_rows": 11160903,
+  "unique_tracked_players": 448,
+  "players_matching_roster": 448,
+  "unique_unmatched_players": 0,
+  "unmatched_player_rows": 0,
+  "unique_tracked_games": 334,
+  "games_matching_reference": 334,
+  "unique_unmatched_games": 0,
+  "unmatched_game_rows": 0
+}

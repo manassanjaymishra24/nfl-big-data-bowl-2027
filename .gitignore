@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# Raw NFL datasets
+game_tracking_2023.csv
+game_tracking_2024.csv
+game_tracking_2025.csv
+player_play.csv
+combine_tracking.csv

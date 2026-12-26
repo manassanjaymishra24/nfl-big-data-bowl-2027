@@ -1,0 +1,346 @@
+position_field,nfl_id,unique_position_count,observed_labels
+lined_up_position_observed_records,55867,3,645 | 718 | 790
+lined_up_position_observed_records,55877,3,324 | 492 | 498
+lined_up_position_observed_records,55879,3,268 | 658 | 782
+lined_up_position_observed_records,55905,3,146 | 201 | 221
+lined_up_position_observed_records,55911,3,547 | 565 | 864
+lined_up_position_observed_records,55914,3,563 | 699 | 812
+lined_up_position_observed_records,55918,3,534 | 645 | 794
+lined_up_position_observed_records,55919,3,797 | 810 | 878
+lined_up_position_observed_records,55929,3,167 | 296 | 368
+lined_up_position_observed_records,55942,3,1044 | 936 | 981
+lined_up_position_observed_records,55947,3,638 | 792 | 841
+lined_up_position_observed_records,55963,2,211 | 59
+lined_up_position_observed_records,55974,3,216 | 241 | 311
+lined_up_position_observed_records,55975,3,219 | 228 | 609
+lined_up_position_observed_records,55988,2,2 | 200
+lined_up_position_observed_records,55989,3,429 | 451 | 685
+lined_up_position_observed_records,55991,3,213 | 452 | 549
+lined_up_position_observed_records,55995,3,213 | 280 | 388
+lined_up_position_observed_records,56001,3,127 | 215 | 53
+lined_up_position_observed_records,56026,3,161 | 177 | 56
+lined_up_position_observed_records,56038,3,162 | 261 | 54
+lined_up_position_observed_records,56059,3,173 | 18 | 204
+lined_up_position_observed_records,56061,3,117 | 5 | 99
+lined_up_position_observed_records,56078,3,563 | 572 | 612
+lined_up_position_observed_records,56096,3,105 | 150 | 74
+lined_up_position_observed_records,56218,3,139 | 253 | 91
+lined_up_position_observed_records,56228,1,69
+lined_up_position_observed_records,56365,1,30
+lined_up_position_observed_records,56408,1,91
+lined_up_position_observed_records,56456,3,169 | 86 | 99
+lined_up_position_observed_records,56461,3,210 | 265 | 94
+lined_up_position_observed_records,56497,2,327 | 814
+lined_up_position_observed_records,56510,3,104 | 120 | 121
+lined_up_position_observed_records,56514,3,125 | 373 | 80
+lined_up_position_observed_records,56571,3,105 | 242 | 95
+lined_up_position_observed_records,56581,2,102 | 90
+lined_up_position_observed_records,57136,2,636 | 773
+lined_up_position_observed_records,57137,2,488 | 908
+lined_up_position_observed_records,57140,2,1026 | 933
+lined_up_position_observed_records,57142,2,431 | 613
+lined_up_position_observed_records,57148,2,193 | 516
+lined_up_position_observed_records,57156,2,233 | 665
+lined_up_position_observed_records,57159,2,380 | 720
+lined_up_position_observed_records,57160,2,673 | 699
+lined_up_position_observed_records,57169,2,330 | 433
+lined_up_position_observed_records,57177,2,180 | 282
+lined_up_position_observed_records,57195,2,24 | 41
+lined_up_position_observed_records,57215,2,387 | 721
+lined_up_position_observed_records,57216,2,374 | 72
+lined_up_position_observed_records,57218,2,231 | 248
+lined_up_position_observed_records,57226,2,112 | 496
+lined_up_position_observed_records,57230,2,106 | 499
+lined_up_position_observed_records,57265,2,377 | 705
+lined_up_position_observed_records,57279,2,14 | 96
+lined_up_position_observed_records,57289,2,211 | 268
+lined_up_position_observed_records,57298,2,40 | 95
+lined_up_position_observed_records,57309,2,266 | 59
+lined_up_position_observed_records,57317,2,119 | 129
+lined_up_position_observed_records,57334,2,184 | 207
+lined_up_position_observed_records,57342,2,333 | 67
+lined_up_position_observed_records,57356,2,199 | 72
+lined_up_position_observed_records,57358,2,138 | 86
+lined_up_position_observed_records,57364,2,113 | 28
+lined_up_position_observed_records,57367,2,103 | 57
+lined_up_position_observed_records,57372,2,348 | 423
+lined_up_position_observed_records,57409,2,117 | 65
+lined_up_position_observed_records,57434,2,252 | 348
+lined_up_position_observed_records,57436,2,179 | 331
+lined_up_position_observed_records,57441,2,35 | 69
+lined_up_position_observed_records,57473,2,56 | 72
+lined_up_position_observed_records,57577,2,33 | 63
+lined_up_position_observed_records,57637,1,85
+lined_up_position_observed_records,58230,1,462
+lined_up_position_observed_records,58248,1,621
+lined_up_position_observed_records,58249,1,648
+lined_up_position_observed_records,58256,1,789
+lined_up_position_observed_records,58257,1,300
+lined_up_position_observed_records,58270,1,454
+lined_up_position_observed_records,58271,1,577
+lined_up_position_observed_records,58277,1,113
+lined_up_position_observed_records,58282,1,309
+lined_up_position_observed_records,58283,1,557
+lined_up_position_observed_records,58314,1,616
+lined_up_position_observed_records,58316,1,223
+lined_up_position_observed_records,58318,1,360
+lined_up_position_observed_records,58328,1,405
+lined_up_position_observed_records,58329,1,245
+lined_up_position_observed_records,58330,1,131
+lined_up_position_observed_records,58340,1,281
+lined_up_position_observed_records,58342,1,294
+lined_up_position_observed_records,58344,1,336
+lined_up_position_observed_records,58345,1,140
+lined_up_position_observed_records,58348,1,534
+lined_up_position_observed_records,58351,1,122
+lined_up_position_observed_records,58353,1,227
+lined_up_position_observed_records,58362,1,581
+lined_up_position_observed_records,58369,1,499
+lined_up_position_observed_records,58381,1,172
+lined_up_position_observed_records,58395,1,87
+lined_up_position_observed_records,58401,1,43
+lined_up_position_observed_records,58403,1,402
+lined_up_position_observed_records,58414,1,64
+lined_up_position_observed_records,58415,1,160
+lined_up_position_observed_records,58452,1,76
+lined_up_position_observed_records,58458,1,299
+lined_up_position_observed_records,58459,1,158
+lined_up_position_observed_records,58486,1,260
+lined_up_position_observed_records,58764,1,61
+lined_up_position_observed_records,58810,1,232
+lined_up_position_observed_records,58825,1,172
+lined_up_position_observed_records,58845,1,138
+lined_up_position_observed_records,58857,1,94
+lined_up_position_observed_records,58931,1,35
+lined_up_position_observed_records,58937,1,93
+lined_up_position_observed_records,58963,1,99
+nfl_position,55867,1,DE
+nfl_position,55877,1,DE
+nfl_position,55879,1,OLB
+nfl_position,55905,1,DE
+nfl_position,55911,1,DE
+nfl_position,55914,1,DT
+nfl_position,55918,1,DT
+nfl_position,55919,1,OLB
+nfl_position,55929,1,DT
+nfl_position,55942,1,OLB
+nfl_position,55947,1,OLB
+nfl_position,55963,1,DT
+nfl_position,55974,1,DE
+nfl_position,55975,1,DT
+nfl_position,55988,1,NT
+nfl_position,55989,1,OLB
+nfl_position,55991,1,DE
+nfl_position,55995,1,DE
+nfl_position,56001,1,OLB
+nfl_position,56026,1,OLB
+nfl_position,56038,1,DE
+nfl_position,56059,1,NT
+nfl_position,56061,1,OLB
+nfl_position,56078,1,DE
+nfl_position,56096,1,DT
+nfl_position,56218,1,DE
+nfl_position,56228,1,DE
+nfl_position,56365,1,DT
+nfl_position,56408,1,DE
+nfl_position,56456,1,DE
+nfl_position,56461,1,DE
+nfl_position,56497,1,DE
+nfl_position,56510,1,OLB
+nfl_position,56514,1,NT
+nfl_position,56571,1,OLB
+nfl_position,56581,1,DT
+nfl_position,57136,1,DE
+nfl_position,57137,1,DT
+nfl_position,57140,1,OLB
+nfl_position,57142,1,OLB
+nfl_position,57148,1,DT
+nfl_position,57156,1,DT
+nfl_position,57159,1,NT
+nfl_position,57160,1,DE
+nfl_position,57169,1,DT
+nfl_position,57177,1,DE
+nfl_position,57195,1,OLB
+nfl_position,57215,1,OLB
+nfl_position,57216,1,DT
+nfl_position,57218,1,DT
+nfl_position,57226,1,DE
+nfl_position,57230,1,DT
+nfl_position,57265,1,DE
+nfl_position,57279,1,OLB
+nfl_position,57289,1,DE
+nfl_position,57298,1,DT
+nfl_position,57309,1,DT
+nfl_position,57317,1,DT
+nfl_position,57334,1,DE
+nfl_position,57342,1,OLB
+nfl_position,57356,1,DE
+nfl_position,57358,1,DE
+nfl_position,57364,1,DT
+nfl_position,57367,1,DT
+nfl_position,57372,1,OLB
+nfl_position,57409,1,DT
+nfl_position,57434,1,DT
+nfl_position,57436,1,DE
+nfl_position,57441,1,DE
+nfl_position,57473,1,DT
+nfl_position,57577,1,DT
+nfl_position,57637,1,DT
+nfl_position,58230,1,DT
+nfl_position,58248,1,DT
+nfl_position,58249,1,DE
+nfl_position,58256,1,OLB
+nfl_position,58257,1,OLB
+nfl_position,58270,1,DT
+nfl_position,58271,1,DE
+nfl_position,58277,1,DE
+nfl_position,58282,1,OLB
+nfl_position,58283,1,OLB
+nfl_position,58314,1,DT
+nfl_position,58316,1,DT
+nfl_position,58318,1,DT
+nfl_position,58328,1,OLB
+nfl_position,58329,1,DE
+nfl_position,58330,1,OLB
+nfl_position,58340,1,DT
+nfl_position,58342,1,DT
+nfl_position,58344,1,DE
+nfl_position,58345,1,DT
+nfl_position,58348,1,DT
+nfl_position,58351,1,OLB
+nfl_position,58353,1,NT
+nfl_position,58362,1,DE
+nfl_position,58369,1,DT
+nfl_position,58381,1,DE
+nfl_position,58395,1,DT
+nfl_position,58401,1,DE
+nfl_position,58403,1,DT
+nfl_position,58414,1,OLB
+nfl_position,58415,1,DT
+nfl_position,58452,1,DT
+nfl_position,58458,1,DT
+nfl_position,58459,1,OLB
+nfl_position,58486,1,DT
+nfl_position,58764,1,OLB
+nfl_position,58810,1,DT
+nfl_position,58825,1,DT
+nfl_position,58845,1,DT
+nfl_position,58857,1,DT
+nfl_position,58931,1,DE
+nfl_position,58937,1,OLB
+nfl_position,58963,1,DT
+combine_combine_position,55867,1,DL
+combine_combine_position,55877,1,DL
+combine_combine_position,55879,1,DL
+combine_combine_position,55905,1,DL
+combine_combine_position,55911,1,DL
+combine_combine_position,55914,1,DL
+combine_combine_position,55918,1,DL
+combine_combine_position,55919,1,DL
+combine_combine_position,55929,1,DL
+combine_combine_position,55942,1,DL
+combine_combine_position,55947,1,DL
+combine_combine_position,55963,1,DL
+combine_combine_position,55974,1,DL
+combine_combine_position,55975,1,DL
+combine_combine_position,55988,1,DL
+combine_combine_position,55989,1,DL
+combine_combine_position,55991,1,DL
+combine_combine_position,55995,1,DL
+combine_combine_position,56001,1,DL
+combine_combine_position,56026,1,DL
+combine_combine_position,56038,1,DL
+combine_combine_position,56059,1,DL
+combine_combine_position,56061,1,DL
+combine_combine_position,56078,1,DL
+combine_combine_position,56096,1,DL
+combine_combine_position,56218,1,DL
+combine_combine_position,56228,1,DL
+combine_combine_position,56365,1,DL
+combine_combine_position,56408,1,DL
+combine_combine_position,56456,1,DL
+combine_combine_position,56461,1,DL
+combine_combine_position,56497,1,DL
+combine_combine_position,56510,1,DL
+combine_combine_position,56514,1,DL
+combine_combine_position,56571,1,DL
+combine_combine_position,56581,1,DL
+combine_combine_position,57136,1,DL
+combine_combine_position,57137,1,DL
+combine_combine_position,57140,1,DL
+combine_combine_position,57142,1,DL
+combine_combine_position,57148,1,DL
+combine_combine_position,57156,1,DL
+combine_combine_position,57159,1,DL
+combine_combine_position,57160,1,DL
+combine_combine_position,57169,1,DL
+combine_combine_position,57177,1,DL
+combine_combine_position,57195,1,DL
+combine_combine_position,57215,1,DL
+combine_combine_position,57216,1,DL
+combine_combine_position,57218,1,DL
+combine_combine_position,57226,1,DL
+combine_combine_position,57230,1,DL
+combine_combine_position,57265,1,DL
+combine_combine_position,57279,1,DL
+combine_combine_position,57289,1,DL
+combine_combine_position,57298,1,DL
+combine_combine_position,57309,1,DL
+combine_combine_position,57317,1,DL
+combine_combine_position,57334,1,DL
+combine_combine_position,57342,1,DL
+combine_combine_position,57356,1,DL
+combine_combine_position,57358,1,DL
+combine_combine_position,57364,1,DL
+combine_combine_position,57367,1,DL
+combine_combine_position,57372,1,DL
+combine_combine_position,57409,1,DL
+combine_combine_position,57434,1,DL
+combine_combine_position,57436,1,DL
+combine_combine_position,57441,1,DL
+combine_combine_position,57473,1,DL
+combine_combine_position,57577,1,DL
+combine_combine_position,57637,1,DL
+combine_combine_position,58230,1,DL
+combine_combine_position,58248,1,DL
+combine_combine_position,58249,1,DL
+combine_combine_position,58256,1,DL
+combine_combine_position,58257,1,DL
+combine_combine_position,58270,1,DL
+combine_combine_position,58271,1,DL
+combine_combine_position,58277,1,DL
+combine_combine_position,58282,1,DL
+combine_combine_position,58283,1,DL
+combine_combine_position,58314,1,DL
+combine_combine_position,58316,1,DL
+combine_combine_position,58318,1,DL
+combine_combine_position,58328,1,DL
+combine_combine_position,58329,1,DL
+combine_combine_position,58330,1,DL
+combine_combine_position,58340,1,DL
+combine_combine_position,58342,1,DL
+combine_combine_position,58344,1,DL
+combine_combine_position,58345,1,DL
+combine_combine_position,58348,1,DL
+combine_combine_position,58351,1,DL
+combine_combine_position,58353,1,DL
+combine_combine_position,58362,1,DL
+combine_combine_position,58369,1,DL
+combine_combine_position,58381,1,DL
+combine_combine_position,58395,1,DL
+combine_combine_position,58401,1,DL
+combine_combine_position,58403,1,DL
+combine_combine_position,58414,1,DL
+combine_combine_position,58415,1,DL
+combine_combine_position,58452,1,DL
+combine_combine_position,58458,1,DL
+combine_combine_position,58459,1,DL
+combine_combine_position,58486,1,DL
+combine_combine_position,58764,1,DL
+combine_combine_position,58810,1,DL
+combine_combine_position,58825,1,DL
+combine_combine_position,58845,1,DL
+combine_combine_position,58857,1,DL
+combine_combine_position,58931,1,DL
+combine_combine_position,58937,1,DL
+combine_combine_position,58963,1,DL

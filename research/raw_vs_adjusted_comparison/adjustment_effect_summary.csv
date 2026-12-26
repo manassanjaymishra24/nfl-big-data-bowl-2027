@@ -1,0 +1,5 @@
+position_group,comparisons,broad_sign_preserved,broad_sign_changed,mean_absolute_raw_to_broad_change
+DB,160,True,36,0.07737348314439536
+DL,160,True,20,0.0787553482519457
+OL,112,True,12,0.09154094689552715
+WR_TE,32,True,10,0.18010388800729937

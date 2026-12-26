@@ -1,0 +1,2 @@
+interval_count,mean_interval,median_interval,min_interval,max_interval,intervals_over_0_1_seconds,intervals_over_0_2_seconds,intervals_over_0_5_seconds
+424784,0.1,0.1,0.1,0.1,0,0,0

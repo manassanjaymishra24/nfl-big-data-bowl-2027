@@ -1,0 +1,12 @@
+{
+  "file": "game_tracking_2023.csv",
+  "total_rows": 3665443,
+  "unique_tracked_players": 156,
+  "players_matching_roster": 156,
+  "unique_unmatched_players": 0,
+  "unmatched_player_rows": 0,
+  "unique_tracked_games": 333,
+  "games_matching_reference": 333,
+  "unique_unmatched_games": 0,
+  "unmatched_game_rows": 0
+}

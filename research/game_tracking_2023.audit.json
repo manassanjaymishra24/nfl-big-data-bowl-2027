@@ -1,0 +1,55 @@
+{
+  "file": "game_tracking_2023.csv",
+  "columns": [
+    "game_id",
+    "play_id",
+    "nfl_id",
+    "time",
+    "x",
+    "y",
+    "s",
+    "a",
+    "dis",
+    "o",
+    "dir",
+    "event"
+  ],
+  "data_rows": 3665443,
+  "malformed_rows_with_extra_columns": 0,
+  "unique_games": 333,
+  "unique_players": 156,
+  "unique_game_play_pairs": 31690,
+  "missing_counts": {
+    "event": 3422066
+  },
+  "numeric_min_max": {
+    "x": [
+      -5.89,
+      126.73
+    ],
+    "y": [
+      -7.29,
+      61.24
+    ],
+    "s": [
+      0.0,
+      12.67
+    ],
+    "a": [
+      0.0,
+      18.33
+    ],
+    "dis": [
+      0.0,
+      3.44
+    ],
+    "o": [
+      0.0,
+      360.0
+    ],
+    "dir": [
+      0.0,
+      360.0
+    ]
+  }
+}
